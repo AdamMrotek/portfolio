@@ -129,6 +129,19 @@
   color: #f5f5f7;
 }
 
+/* Keyboard focus: an ink ring over the light bar, a light one on the dark
+   pill (an ink ring there would vanish into the pill). 2px so it reads. */
+.site-nav.is-docked {
+  --fnb-ring: #f5f5f7;
+}
+
+.site-nav .fnb_logo:focus-visible,
+.site-nav .fnb_link:focus-visible,
+.site-nav .fnb_cta:focus-visible,
+.site-nav.is-docked .fnb_logo:focus-visible .fnb_logo_mark {
+  outline-width: 2px;
+}
+
 .site-nav .fnb_link {
   position: relative;
 }
