@@ -133,7 +133,8 @@ function EntryInfo({
         )}
         <h3 className="text-[17px] font-medium tracking-tight text-ink">{entry.company}</h3>
       </div>
-      <p data-atl-rise className="mt-2 text-[13px] text-muted">
+      {/* Tenure for "Present" roles uses today's date, so it can differ from the prerendered HTML. */}
+      <p data-atl-rise className="mt-2 text-[13px] text-muted" suppressHydrationWarning>
         {entry.role}, {entry.location}
         <br />
         {entry.period}
